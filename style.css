@@ -21,7 +21,7 @@ body {
 .card-container {
   background-color: #fff;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+ 
   max-width: 800px;
   border-radius: 10px;
   overflow: hidden;
@@ -126,20 +126,21 @@ body {
 
   .header {
     grid-column: 1;
-    text-align: center;
+    text-align: start;
   }
 
   .plan, .why-us {
-    text-align: center;
+    text-align: start;
   }
 
+  
   .plan button {
     width: 80;
     margin: 1.5rem auto 0;
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 320px) {
   body {
     padding: 1rem;
   }
@@ -147,10 +148,11 @@ body {
   .card-container {
     display: flex;
     flex-direction: column;
+    margin: 10px;
   }
 
   .header, .plan, .why-us {
-    text-align: center;
+    text-align: start;
     padding: 1.5rem;
   }
 

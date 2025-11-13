@@ -13,6 +13,9 @@ Créer une interface simple qui présente :
 - Une section "Why Us" (avantages)
 
 ---
+# dificulté renconté
+c'est ma toute premiere fois que j'aprends le html et css du coups j'arrive pas a saisir tout les proprieté et leurs valeur mais ça viens petit à petit.
+
 
 ## Style Guide Appliqué
 
@@ -26,7 +29,7 @@ Créer une interface simple qui présente :
 | **Texte principal** | #333 |
 | **Texte secondaire** | #666 |
 
----
+--- 
 
 ## Comportement Responsive
 
@@ -38,8 +41,5 @@ Créer une interface simple qui présente :
 ## Interactivité
 
 Le bouton “Sign Up” change de couleur au survol :
-
-```css
-button:hover {
-  background-color: #b3df2f;
-}
+# voici un aperç de mon travail
+# ![](./single.png)
