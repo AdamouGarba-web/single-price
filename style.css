@@ -1,0 +1,160 @@
+/* Reset de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* corps de page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/*      CONTENEUR PRINCIPAL     */
+
+.card-container {
+  background-color: #fff;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 800px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  margin: auto;
+}
+
+/*      SECTION HEADER      */
+
+.header {
+  grid-column: 1 / 3;
+  padding: 2rem;
+}
+
+.header h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.header .class1 {
+  color: #c0df34;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.header P {
+  color: #666;
+  line-height: 1.6;
+}
+
+/*      SECTION PLAN      */
+
+.plan {
+  background-color: #1eb8a8;
+  color: white;
+  padding: 2rem;
+}
+
+.plan h3 {
+  margin-bottom: 1rem;
+}
+
+.plan .price {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.plan .per-month {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-left: 0.5rem;
+}
+
+.plan button {
+  margin-top: 1.5rem;
+  width: 100%;
+  background-color: #c4f13b;
+  border: none;
+  border-radius: 5px;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: #333;
+  cursor: pointer;
+  transition: background-color 0.3 ease, transform 0.2 ease;
+}
+
+/*      Effet hover bouton      */
+
+.plan button:hover {
+  background-color: #b3df2f;
+  transform: translate(-2px);
+}
+
+/*      SECTION WHY US      */
+
+.why-us {
+  background-color: #43d6c7;
+  color: white;
+  padding: 2rem;
+}
+
+.why-us h3 {
+  margin-bottom: 1rem;
+}
+
+.why-us ul {
+  list-style: none;
+}
+
+.why-us li {
+  margin-bottom: 0.5rem;
+  font-size: 16px;
+}
+
+/*        Responsive design       */
+
+@media (max-width: 768px) {
+  .card-container{
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    grid-column: 1;
+    text-align: center;
+  }
+
+  .plan, .why-us {
+    text-align: center;
+  }
+
+  .plan button {
+    width: 80;
+    margin: 1.5rem auto 0;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+  }
+
+  .card-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .header, .plan, .why-us {
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .plan button {
+    width: 100%;
+  }
+}
